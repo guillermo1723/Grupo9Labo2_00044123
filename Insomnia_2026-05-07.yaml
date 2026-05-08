@@ -1,0 +1,136 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My Collection
+meta:
+  id: wrk_17152461ced64c7f962fbaa0d0198e31
+  created: 1777406880579
+  modified: 1777406880579
+  description: ""
+collection:
+  - url: http://localhost:4000/api/pirata/create
+    name: New Request
+    meta:
+      id: req_1c22a7ce3d314507826b2888334d708c
+      created: 1778195384988
+      modified: 1778195425818
+      isPrivate: false
+      description: ""
+      sortKey: -1778195384988
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Luffy",
+          "bounty": 3000000000,
+          "crew": 10,
+          "isActive": true
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4000/api/pirata/find/2e261629-8d44-46d8-a14d-eae4a4208c9b
+    name: New Request
+    meta:
+      id: req_636a87763ff740e3b540e46aa8b856d9
+      created: 1778195432834
+      modified: 1778201406027
+      isPrivate: false
+      description: ""
+      sortKey: -1778195432834
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4000/api/pirata/update/2e261629-8d44-46d8-a14d-eae4a4208c9b
+    name: New Request
+    meta:
+      id: req_4edbc0567dd34603a1abe8e38174889e
+      created: 1778195508886
+      modified: 1778201417533
+      isPrivate: false
+      description: ""
+      sortKey: -1778195508886
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Luffy Gear 5",
+          "bounty": 5000000000,
+          "crew": 10,
+          "isActive": true
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4000/api/pirata/delete/2e261629-8d44-46d8-a14d-eae4a4208c9b
+    name: New Request
+    meta:
+      id: req_0025b09e79a843a393c2a8d262666d49
+      created: 1778195741860
+      modified: 1778201427249
+      isPrivate: false
+      description: ""
+      sortKey: -1778195741860
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_6496707f1c6668e780930e0b56f29cae8b088d8e
+    created: 1777406880590
+    modified: 1777406880590
+environments:
+  name: Base Environment
+  meta:
+    id: env_6496707f1c6668e780930e0b56f29cae8b088d8e
+    created: 1777406880587
+    modified: 1777406880587
+    isPrivate: false
